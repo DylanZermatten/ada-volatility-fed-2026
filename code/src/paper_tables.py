@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """LaTeX bodies of Tables 1-5 of the paper, written from the CSV files of tables/ (req. 4.11).
 
 Formatting only: every number is read from a CSV produced by the

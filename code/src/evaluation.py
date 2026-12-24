@@ -1,3 +1,5 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
+# Exception: Claude Code wrote the first version of dm_test (see the comment above it).
 """Diebold-Mariano test with Newey-West variance, Holm correction, output metadata.
 
 Rules: docs/analysis_plan.md, item 2 and section of 2026-12-01 (B5).

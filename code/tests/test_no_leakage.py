@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test that the stock selection uses 2002 data only. Run by Dylan Zermatten.
 """Leakage test no. 6 of the plan (references/plan.md, Fuites): the choice of the 100 stocks uses only the volume of the
 first year (2002). Tests 1-5 live in test_volatility.py, test_splits_models.py and test_fed_features.py (P-019).
 Known limit, not tested here: eligibility (current index member with a full history since 2002) uses future

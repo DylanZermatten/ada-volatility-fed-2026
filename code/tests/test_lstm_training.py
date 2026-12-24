@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the LSTM training and saved tasks (src/run_parallel.py). Run by Dylan Zermatten.
 """Regression tests for LSTM training and saved tasks."""
 import sys
 from pathlib import Path

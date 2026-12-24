@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """HAR in log-variance: per-stock OLS and pooled OLS with one intercept per stock; walk-forward.
 
 Rules: docs/analysis_plan.md (items 3, 7 and section of 2026-12-01, B3).

@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Download functions for the raw data snapshot (not run by default).
 
 The FRED key is read only from the environment variable FRED_API_KEY.

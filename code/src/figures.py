@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Data of Fig. 1-4 of the paper (references/plan.md, section Papier): each function returns the table that the
 figure plots, so every number of a figure is also saved in tables/ (req. 4.11).
 

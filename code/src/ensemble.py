@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Mean of the three LSTM seeds (decision Q16a of 2026-12-02).
 
 Require seeds 42, 43 and 44 with identical targets and unique keys. Average the three variance forecasts.

@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the robustness checks R1-R5 (src/robustness.py). Run by Dylan Zermatten.
 """Robustness checks R1-R5 (decisions Q26a-Q32a of 2026-12-05, docs/plan-change-2026-12-05-robustness.md)."""
 import sys
 from pathlib import Path

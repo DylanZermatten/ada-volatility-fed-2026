@@ -1,3 +1,5 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
+# Exception: Claude Code wrote the first version of window_split (see the comment above it).
 """Walk-forward split of one training window (purge, validation, weights, normalisation).
 
 Rule (references/plan.md, Protocole principal): an origin t enters if the end of its

@@ -114,6 +114,10 @@ Run `02_clean_merge` first: it creates the processed panel and the SEP revision 
 
 Stock prices come from Yahoo Finance via yfinance; SEP projections come from FRED/ALFRED (Federal Reserve Bank of St. Louis); the FOMC meeting calendar is built from the Federal Reserve Board website. See `LICENSE_DATA.md` for sources and terms of use.
 
+## Authorship
+
+Analysis code: written by Dylan Zermatten, corrected and optimised with Claude Code. Tests: written by Claude Code. Exceptions are named in the file headers; all tools are listed in the paper's appendix.
+
 ## Requirements covered
 
 - 4.24: running time and machine (sections Machine and Running time).

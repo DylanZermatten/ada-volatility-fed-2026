@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the FOMC date parser (src/get_data.py). Run by Dylan Zermatten.
 """Tests of the FOMC date parser in code/src/get_data.py (offline)."""
 import sys
 from pathlib import Path

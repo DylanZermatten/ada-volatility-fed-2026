@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Announcement days, crises, Brown-Forsythe criterion of the Gaussian process, error analysis, HAR diagnostics.
 
 Decisions Q21a-Q25a, docs/plan-change-2026-12-05.md.

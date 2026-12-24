@@ -1,3 +1,5 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
+# Exceptions: the Linux data-identity fix (Claude Code) and the load_grid change after the Codex review; see the comments.
 """Evaluation of the LSTM grids: inventory of the 360 tasks, provenance, mean of the seeds, alignment with the
 expected test keys, test losses, DM tests T1-T4 recomputed from the forecasts with Holm per loss family,
 sensitivity without floored days (B6), exploratory Fed pairs of B5.

@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the Fed variables (src/fed_features.py). Run by Dylan Zermatten.
 """Tests of code/src/fed_features.py (run: pytest code/tests -q)."""
 import sys
 from pathlib import Path

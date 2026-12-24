@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the announcement and crisis windows (src/subperiods.py). Run by Dylan Zermatten.
 """Announcement days, crises and the Brown-Forsythe criterion (decisions Q21a-Q23a of 2026-12-05)."""
 import sys
 from pathlib import Path

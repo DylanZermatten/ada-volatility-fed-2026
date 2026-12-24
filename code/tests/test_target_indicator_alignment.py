@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test that targets and Fed indicators cover the same days. Run by Dylan Zermatten.
 """A5: the target window (trading days t+1..t+h) and the indicator window cover the same days.
 
 Method: on the real trading days, give variance 1 to every day except a meeting day M (variance 1e6),

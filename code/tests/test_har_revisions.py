@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the revision models and Driscoll-Kraay standard errors (src/har.py). Run by Dylan Zermatten.
 """Tests for the decisions of 2026-12-01, 17:40 (notes/plan-change-2026-12-01.md), written before the code.
 
 Driscoll-Kraay standard errors, Frisch-Waugh common coefficient, revision sample and June 2020 robustness.

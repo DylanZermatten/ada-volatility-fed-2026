@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """LSTM tuning on the first window: one variable at a time, validation QLIKE 2007, mean of 3 seeds.
 
 Order: units, then learning rate, then dropout;

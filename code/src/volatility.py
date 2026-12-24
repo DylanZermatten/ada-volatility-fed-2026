@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Garman-Klass variance, floor, forecast targets and HAR features.
 
 Formulas from references/plan.md (Target and HAR). Every function expects a panel

@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the variance, targets and HAR features (src/volatility.py). Run by Dylan Zermatten.
 """Tests of code/src/volatility.py (run: pytest code/tests -q)."""
 import math
 import sys

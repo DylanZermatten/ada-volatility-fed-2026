@@ -1,3 +1,5 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
+# Exceptions: the Linux data-identity fix (Claude Code) and the R5 sample after the Codex review; see the comments.
 """Robustness checks R1-R5: Parkinson (R1), 5-year rolling window (R2), 100 stocks drawn from the 367 (R3),
 LSTM window of 10 and 44 days (R4), re-training on the whole purged sample (R5); data, splits, HAR, evaluation.
 

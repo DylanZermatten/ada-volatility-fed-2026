@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the losses and the Diebold-Mariano test (src/losses.py, src/evaluation.py). Run by Dylan Zermatten.
 """Tests of code/src/losses.py and code/src/evaluation.py (written before the modules).
 
 Rules in docs/analysis_plan.md (B4, B5).

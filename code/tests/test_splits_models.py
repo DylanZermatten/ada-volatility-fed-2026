@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the splits and the LSTM windows (src/splits.py, src/models.py). Run by Dylan Zermatten.
 """Tests of code/src/splits.py and code/src/models.py (run: pytest code/tests -q).
 
 Synthetic panel: 3 tickers, business days 2005-01-03 to 2008-12-31.

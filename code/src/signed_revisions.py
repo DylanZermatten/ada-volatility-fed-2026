@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Signed SEP revisions, one series at a time (item 3 of the analysis plan, P-018).
 
 Rules: docs/plan-change-2026-12-06-signed-revisions.md. Reuses fed_features (grid, revisions, training std,

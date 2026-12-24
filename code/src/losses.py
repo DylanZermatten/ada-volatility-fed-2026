@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Losses on the variance scale and the return from log-variance to variance.
 
 Rules: docs/analysis_plan.md, items 1-2 and section of 2026-12-01 (B3, B4).

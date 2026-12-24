@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the LSTM protocol (decisions Q16-Q20). Run by Dylan Zermatten.
 """Decisions Q16-Q20 of 2026-12-02 (dated note docs/plan-change-2026-12-02-lstm.md)."""
 import sys
 from pathlib import Path

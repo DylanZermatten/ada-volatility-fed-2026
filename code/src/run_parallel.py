@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Run LSTM training tasks, a few processes at a time, with a checked resume; tuning, then grids.
 
 Training uses fixed constant channels, fold-specific SEP scales and validation stopping (Q16-Q20).

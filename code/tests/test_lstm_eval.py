@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the LSTM evaluation (src/lstm_eval.py). Run by Dylan Zermatten.
 """Regression tests for the LSTM evaluation."""
 import sys
 from pathlib import Path

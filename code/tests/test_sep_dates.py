@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the SEP publication dates. Run by Dylan Zermatten.
 """SEP publication dates against a hard-coded reference list (A1, 2026-12-01).
 
 Source of the reference list, read on 2026-12-01:

@@ -1,3 +1,5 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
+# Exception: Claude Code wrote the first version of WindowDataset (see the comment above it).
 """Pooled LSTM on 22 daily log-variances: dataset, model, training with early stopping.
 
 Architecture from references/plan.md (LSTM): 1 layer, linear output, MSE on log-variance.

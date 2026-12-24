@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Single LSTM launcher: tuning, then every grid with the configuration retained for each horizon.
 
 Creates output folders on a fresh tree and supports a reduced end-to-end check.

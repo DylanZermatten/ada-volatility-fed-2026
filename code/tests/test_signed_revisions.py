@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the signed SEP revisions (src/signed_revisions.py). Run by Dylan Zermatten.
 """Tests of the signed SEP revisions per series (docs/plan-change-2026-12-06-signed-revisions.md, P-018).
 
 Checks scaling, the five-close signal and the first revision date.

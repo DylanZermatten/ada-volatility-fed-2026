@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the HAR models (src/har.py). Run by Dylan Zermatten.
 """Tests of code/src/har.py: simulated coefficients, fixed effects, no leakage (written before the module)."""
 import sys
 from pathlib import Path

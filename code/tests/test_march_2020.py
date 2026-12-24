@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test the treatment of the cancelled meeting of March 2020. Run by Dylan Zermatten.
 """March 2020: the cancelled meeting of 17-18 March, with its announced SEP, stays on the calendar file (Q1b,
 Q8b), and the indicators follow what was public at each close (Q20a of 2026-12-02: cancellation public on 15.03).
 """

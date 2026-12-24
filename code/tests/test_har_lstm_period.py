@@ -1,3 +1,4 @@
+# Written by Claude Code (Anthropic), asked to test that HAR and the LSTM use the same estimation period. Run by Dylan Zermatten.
 """P-023: HAR is estimated on exactly the period of the LSTM weights (references/plan.md, Protocole principal).
 Checked on the real panel: same number of rows and same first and last origin, for h = 1 and 5 and three test
 years (both take the train mask of splits.window_split).

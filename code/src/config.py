@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Single source of paths, dates, seeds and fixed settings.
 
 Settings follow the project plan.

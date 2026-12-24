@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """LSTM tasks of the robustness checks R1-R5 (decisions Q26a-Q32a, docs/plan-change-2026-12-05-robustness.md).
 
 A task is

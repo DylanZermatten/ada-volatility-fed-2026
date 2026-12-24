@@ -1,3 +1,4 @@
+# Written by Dylan Zermatten; corrected and optimised with Claude Code (Anthropic).
 """Fed variables: FOMC calendar indicators and the size of SEP revisions.
 
 Rules: e-mail to the supervisor of 13 Nov. 2026 and docs/analysis_plan.md (item 12).
