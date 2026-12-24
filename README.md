@@ -11,10 +11,14 @@ Eligibility uses survival up to 2026 (survivorship bias): the results are a hist
 Periods: forecast origins of the test run from 2 January 2008 to 30 October 2026 (h = 1) or 26 October 2026 (h = 5); the last target ends on 2 November 2026.
 "Validation 2007" means the last 252 common origins before the test year, whose targets end in 2007 (origins 28.12.2006 to 28.12.2007 at h = 1, 21.12.2006 to 21.12.2007 at h = 5).
 
+## Video
+
+Project presentation: [watch the video on YouTube](https://www.youtube.com/watch?v=brTo3IvtBNE)
+
 ## Machine
 
 All results were produced on a MacBook Pro (Intel x86_64), macOS 15.8.3, Python 3.12.16, CPU only, 1 PyTorch thread.
-Reproduction was tested in the course Nuvolos workspace (1 vCPU, 4 GB): to be completed.
+Reproduction was tested on 24 December 2026 in the course Nuvolos workspace (1 vCPU, Python 3.12.12), from a fresh clone and the saved LSTM forecasts: the eight notebooks 02 and 04 to 10 ran without error, the main tests T1 to T4 were reproduced, and the 160 tests passed.
 
 ## Install
 
@@ -91,18 +95,18 @@ Run `02_clean_merge` first: it creates the processed panel and the SEP revision 
 
 ## Running time
 
-| Step | Mac | Nuvolos |
+| Step | Mac | Nuvolos (24.12.2026) |
 |---|---|---|
-| `02_clean_merge` | 14 s | to be measured |
-| `04_har` | 4 min 7 s (6.12.2026, nbconvert wall time) | to be measured |
+| `02_clean_merge` | 14 s | 16 s |
+| `04_har` | 4 min 7 s (6.12.2026, nbconvert wall time) | 2 min 12 s |
 | LSTM tuning and grid (`src.launch_lstm`) | 3 h 39 min (run of 5 to 6.12.2026, 3 processes; the grid alone 3 h 31 min) | not run |
-| `05_lstm_walkforward` | 3 min 3 s | to be measured |
-| `06_evaluation` | 4 min 52 s (21.12.2026) | to be measured |
-| `07_figures_tables` | 1 min 9 s (6.12.2026) | to be measured |
-| `08_announcements_crises_errors` | 1 min 52 s (6.12.2026) | to be measured |
+| `05_lstm_walkforward` | 3 min 3 s | 29 s |
+| `06_evaluation` | 4 min 52 s (21.12.2026) | 1 min 36 s |
+| `07_figures_tables` | 1 min 9 s (6.12.2026) | 41 s |
+| `08_announcements_crises_errors` | 1 min 52 s (6.12.2026) | 54 s |
 | Robustness LSTM (`src.robust_lstm`) | 6 h 1 min (run of 6.12.2026, 3 processes) | not run |
-| `09_robustness` | 10 min 17 s (21.12.2026) | to be measured |
-| `10_signed_revisions` | 1 min 10 s (6.12.2026) | to be measured |
+| `09_robustness` | 10 min 17 s (21.12.2026) | 5 min 18 s |
+| `10_signed_revisions` | 1 min 10 s (6.12.2026) | 28 s |
 
 `tables/lstm_compute_time.csv` records the measured time of each LSTM run. `tables/lstm_time_projection.csv` is the projection of 1.12.2026 (analysis plan, item 11), made before the first run; its script is not kept.
 
